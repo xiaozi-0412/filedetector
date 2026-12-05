@@ -7,3 +7,6 @@ source.include_exts = py,png,jpg,ttf
 requirements = python3,kivy
 orientation = portrait
 version = 0.1
+log_level = 2
+android.sdk = 24
+android.build_tools = 34.0.0
