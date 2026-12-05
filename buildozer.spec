@@ -8,5 +8,6 @@ requirements = python3,kivy
 orientation = portrait
 version = 0.1
 log_level = 2
-android.sdk = 24
+android.api = 33
 android.build_tools = 34.0.0
+android.sdk_path = /usr/local/lib/android/sdk
