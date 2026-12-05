@@ -1,0 +1,9 @@
+title = 文件检测器
+package.name = filedetector
+package.domain = com.filedetector
+source.dir = .
+source.include_exts = py,kv,ttf,json,png
+requirements = python3,kivy
+android.permissions = MANAGE_EXTERNAL_STORAGE, READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE
+android.accept_sdk_license = True
+android.api = 33
